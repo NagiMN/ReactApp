@@ -37,6 +37,7 @@
   },
   "overrides": {
     "@pmmmwh/react-refresh-webpack-plugin": "0.6.3",
+    "glob": "14.0.6",
     "postcss": "8.5.23",
     "resolve-url-loader": "5.0.0",
     "svgo": "2.8.4",
